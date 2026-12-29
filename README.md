@@ -3,9 +3,10 @@
 - 📫 E-mail para contato: rapha.cx@live.com 
 <div align="center">
   <a href="https://github.com/hollowgreen">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=hollowgreen&show_icons=true&theme=blue-green&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hollowgreen&layout=compact&langs_count=7&theme=blue-green"/>
-</div> </a>
+  <img height="160" alt="Estatísticas públicas do GitHub" src="https://github-stats-extended.vercel.app/api?username=hollowgreen&amp;show_icons=true&amp;theme=blue-green&amp;include_all_commits=true&amp;locale=pt-br"/>
+  <img height="160" alt="Linguagens mais utilizadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hollowgreen&amp;layout=compact&amp;langs_count=7&amp;theme=blue-green&amp;locale=pt-br"/>
+  </a>
+</div>
 
 Em construção. 
 
